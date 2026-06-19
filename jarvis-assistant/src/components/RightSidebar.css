@@ -1,0 +1,135 @@
+.right-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(0, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow-y: auto;
+}
+
+.sidebar-section {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #00ffff;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.1);
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.task-item:hover {
+  background: rgba(0, 255, 255, 0.1);
+  border-color: rgba(0, 255, 255, 0.3);
+}
+
+.task-number {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 255, 255, 0.2);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: bold;
+  color: #00ffff;
+}
+
+.task-text {
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: rgba(255, 255, 0, 0.05);
+  border: 1px solid rgba(255, 255, 0, 0.1);
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.notification-item:hover {
+  background: rgba(255, 255, 0, 0.1);
+  border-color: rgba(255, 255, 0, 0.3);
+}
+
+.notification-icon {
+  font-size: 16px;
+  color: #ffff00;
+}
+
+.notification-text {
+  flex: 1;
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+.notification-count {
+  font-size: 12px;
+  color: #ffff00;
+  font-weight: bold;
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dashboard-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  background: rgba(0, 128, 255, 0.05);
+  border: 1px solid rgba(0, 128, 255, 0.1);
+  border-radius: 6px;
+}
+
+.dashboard-label {
+  font-size: 11px;
+  color: #a0a0a0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.dashboard-value {
+  font-size: 14px;
+  color: #e0e0e0;
+  font-weight: 500;
+}

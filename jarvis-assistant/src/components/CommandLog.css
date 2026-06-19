@@ -1,0 +1,57 @@
+.command-log {
+  height: 120px;
+  background: rgba(0, 0, 0, 0.4);
+  border-top: 1px solid rgba(0, 255, 255, 0.2);
+  padding: 15px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.log-header {
+  margin-bottom: 10px;
+}
+
+.log-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #00ffff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.log-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+}
+
+.log-entry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+}
+
+.log-entry.response {
+  background: rgba(0, 255, 255, 0.05);
+  border-left: 2px solid #00ffff;
+}
+
+.log-prompt {
+  color: #00ffff;
+  font-weight: bold;
+}
+
+.log-command {
+  color: #e0e0e0;
+  font-size: 13px;
+}
+
+.jarvis-response {
+  color: #00ffff;
+}
